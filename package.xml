@@ -3,7 +3,7 @@
   <name>ros2_arm_impedance_sim</name>
   <version>0.1.0</version>
   <description>ROS 2 2-DOF arm controller with RViz and Gazebo Fortress simulation.</description>
-  <maintainer email="yasinagahan16@gmail.com">yasinagahan16</maintainer>
+  <maintainer email="226508519+yasinagahan16@users.noreply.github.com">yasinagahan16</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
